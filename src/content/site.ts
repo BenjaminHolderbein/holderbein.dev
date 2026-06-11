@@ -173,7 +173,7 @@ export const site: Site = {
         },
         {
           label: "Repo",
-          href: "https://github.com/NandakumarGunalan/ecommerce-ticket-assistant",
+          href: "https://github.com/BenjaminHolderbein/ecommerce-ticket-assistant",
         },
       ],
     },
