@@ -54,14 +54,14 @@ export const site: Site = {
   domain: "holderbein.dev",
   location: "San Francisco, CA",
   role: "AI Engineer",
-  availability: "July 2026",
+  availability: "Now",
   oneLiner:
-    "AI Engineer & Master's student building and deploying LLM systems.",
+    "AI Engineer building and deploying LLM systems — open to full-time roles.",
   bioShort:
-    "I build retrieval and LLM systems that actually ship. Currently at Asurion replacing a 3-year-old semantic search with a modular RAG pipeline serving 10,000+ daily queries, while finishing my M.S. in Data Science & AI at USF.",
+    "I build and evaluate retrieval and LLM systems. I recently finished my M.S. in Data Science & AI at USF and wrapped an AI Engineering role at Asurion, where I designed a modular RAG pipeline and the eval harness behind it. Now open to full-time AI/ML roles.",
   bioLong: [
     "I'm an AI Engineer based in San Francisco. My day-to-day is RAG plumbing: ingestion, chunking, embeddings, retrieval, evals — making sure the thing that comes out the other end is actually better than what was there before.",
-    "Right now I'm at Asurion, where I built a modular RAG system that replaces a three-year-old semantic search serving 10,000+ daily customer queries. Before that I shipped a React Native app at StudyStudio.ai, an NLP matching system at USF's Data Institute that's still in production, and time-series pipelines for residential energy research at Frontier Energy.",
+    "Most recently I was at Asurion, where I designed a modular RAG pipeline as a candidate replacement for a three-year-old semantic search, and built the eval harness — benchmarking embedding and translation models — to back the case. Before that I shipped a React Native app at StudyStudio.ai, an NLP matching system at USF's Data Institute that's still in production, and time-series pipelines for residential energy research at Frontier Energy.",
     "Outside of work I ran USF's 100+ member rock climbing club for two years. I like things that are precise, durable, and slightly understated.",
   ],
   links: [
@@ -87,8 +87,8 @@ export const site: Site = {
     },
   ],
   now: [
-    "Building the next iteration of Asurion's retrieval stack — eval harness over BGE / Qwen3 / Nemotron / Gemini.",
-    "Wrapping up my M.S. in Data Science & AI at USF (June 2026).",
+    "Open to full-time AI/ML engineering roles — retrieval, RAG, evals, and LLM systems.",
+    "Just finished my M.S. in Data Science & AI at USF.",
     "Reading: Sebastian Raschka — Build a Large Language Model.",
   ],
   experience: [
@@ -97,10 +97,10 @@ export const site: Site = {
       org: "Asurion",
       where: "San Francisco",
       start: "Oct 2025",
-      end: "Present",
-      yearRange: "2025 — Now",
+      end: "Jun 2026",
+      yearRange: "2025 — 2026",
       blurb:
-        "Built a modular multi-tenant RAG ingestion pipeline replacing a 3-year-old semantic search serving 10,000+ daily customer queries — cut deployment from full-code to zero-code config. Benchmarked four embedding models (BGE, Qwen3, Nemotron, Gemini) for production selection. On the voice side, led the opus-mt vs Gemini eval for IVR translation — opus-mt shipped at 7.3× lower latency (p50 138ms vs 1011ms) and an 88% good-rate on an 800-row EN-ES test set. Ran a 10K-message corpus experiment that surfaced an email-dictation failure in 76% of voice-safety calls and shipped the fix.",
+        "Designed a modular multi-tenant RAG ingestion pipeline as a candidate replacement for a 3-year-old semantic search — cutting new-tenant setup from full-code to zero-code config. Benchmarked four embedding models (BGE, Qwen3, Nemotron, Gemini) for production selection. On the voice side, led the opus-mt vs Gemini eval for IVR translation — opus-mt came out 7.3× lower latency (p50 138ms vs 1011ms) with an 88% good-rate on an 800-row EN-ES test set. Ran a 10K-message corpus experiment that surfaced an email-dictation failure in 76% of voice-safety calls and designed the fix.",
       stack: ["RAG", "Redis", "opus-mt", "BGE", "Qwen3", "Nemotron", "Gemini", "DeepEval"],
     },
     {
@@ -145,7 +145,7 @@ export const site: Site = {
       start: "Jul 2025",
       end: "Jun 2026",
       yearRange: "2025 — 2026",
-      details: "Expected June 2026",
+      details: "Completed June 2026",
     },
     {
       degree: "B.S. in Data Science",
