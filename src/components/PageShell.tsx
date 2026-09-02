@@ -8,7 +8,7 @@ export function PageShell({
   active,
   children,
 }: {
-  active: "home" | "projects" | "resume";
+  active: "home" | "projects" | "resume" | "privacy";
   children: React.ReactNode;
 }) {
   return (
@@ -40,7 +40,11 @@ export function PageShell({
   );
 }
 
-function Topbar({ active }: { active: "home" | "projects" | "resume" }) {
+function Topbar({
+  active,
+}: {
+  active: "home" | "projects" | "resume" | "privacy";
+}) {
   const items: Array<{
     href: string;
     label: string;
@@ -95,9 +99,14 @@ function Footer() {
   return (
     <footer className="mt-20 flex flex-wrap justify-between gap-4 border-t border-sage-hair pt-8 font-mono text-[11px] uppercase tracking-[0.10em] text-ink-faint">
       <span>© 2026 {site.name}</span>
-      <span>
-        <span className="text-sage-mid">San Francisco</span> · Available{" "}
-        {site.availability}
+      <span className="flex gap-4">
+        <Link href="/privacy" className="transition-colors hover:text-ink">
+          Privacy
+        </Link>
+        <span>
+          <span className="text-sage-mid">San Francisco</span> · Available{" "}
+          {site.availability}
+        </span>
       </span>
     </footer>
   );
